@@ -1,0 +1,25 @@
+Contract law governs legally binding agreements, requiring core elements like
+offer, acceptance, consideration (exchange of value), intent, capacity, and legality for enforceability, with core principles detailed in acts like India's Contract Act, 1872. While written texts (like casebooks by Ewan McKendrick or Mulla) explain principles, even modern texts like text messages can form contracts if they meet these essentials, emphasizing clear language, understanding, and adherence to rules like the Statute of Frauds for some written agreements. 
+Core Elements of a Contract
+For an agreement to be a legally binding contract, it generally needs:
+
+    Offer & Acceptance: A clear proposal and unequivocal agreement to its terms.
+    Consideration: Something of value exchanged (money, goods, services, promises).
+    Capacity: Parties must be legally competent (age, mental soundness).
+    Intention: A mutual intent to create legal relations.
+    Legality: The purpose must be lawful.
+    Certainty: Terms must be clear (meeting of the minds). 
+
+Key Legal Texts & Concepts
+
+    Indian Contract Act, 1872: A foundational text in India covering communication, acceptance, voidable contracts, fraud, coercion, etc..
+    Casebooks: Books like Contract Law: Text, Cases, and Materials (Ewan McKendrick) balance legal principles with actual case law.
+    Statute of Frauds: Requires certain types of contracts (e.g., land sales, long-term agreements) to be in writing. 
+
+Modern Context (E-Contracts)
+
+    Electronic communications, including text messages, can form contracts if they contain all essential elements, though clarity is crucial. 
+
+What "Contract Law Text" Means
+
+    It refers to foundational legal principles, legislation (like the Indian Contract Act), and educational materials (books, case studies) that explain how agreements become enforceable promises. 
